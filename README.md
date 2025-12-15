@@ -15,4 +15,4 @@ Selvaggi Matteo 866250
 
 ## Dataset
 
-Il dataset utilizzato è indicato nel notebook `student.ipynb`.
+Il dataset utilizzato è indicato nel notebook e nella relazione.
